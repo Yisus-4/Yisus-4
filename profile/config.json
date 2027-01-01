@@ -1,0 +1,119 @@
+{
+  "username": "Yisus-4",
+  "shortName": "JESUS",
+  "role": "Desarrollador de software · Apps nativas, sistemas web y herramientas",
+  "location": "Argentina",
+  "projectsSource": "pinned",
+  "about": [
+    {
+      "message": "Construyendo apps nativas livianas y herramientas a medida",
+      "date": "hoy"
+    },
+    {
+      "message": "Profundizando en arquitectura, IA aplicada y sistemas confiables",
+      "date": "esta semana"
+    },
+    {
+      "message": "Lancé Flux (Rust/Win32), needle (Swift) y sistemas web para UNdeC",
+      "date": "últimos meses"
+    },
+    {
+      "message": "Empecé a construir software enfocado en rendimiento y simplicidad",
+      "date": "2021"
+    }
+  ],
+  "stack": [
+    { "name": "Rust", "icon": "rust" },
+    { "name": "Python", "icon": "python" },
+    { "name": "Java", "icon": "openjdk" },
+    { "name": "Swift", "icon": "swift" },
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "Spring Boot", "icon": "springboot" },
+    { "name": "Angular", "icon": "angular" },
+    { "name": "Docker", "icon": "docker" },
+    { "name": "PostgreSQL", "icon": "postgresql" },
+    { "name": "Git", "icon": "git" },
+    { "name": "Linux", "icon": "linux" },
+    { "name": "Actions", "icon": "githubactions" },
+    { "name": "HTML5", "icon": "html5" },
+    { "name": "CSS", "icon": "css" },
+    { "name": "Node.js", "icon": "nodedotjs" },
+    { "name": "Vercel", "icon": "vercel" }
+  ],
+  "projects": [
+    {
+      "name": "Flux",
+      "url": "https://github.com/Yisus-4/Flux",
+      "description": "HUD y launcher nativo ultra liviano para Windows 11 (<25 MB RAM).",
+      "language": "Rust",
+      "languageColor": "#DEA584",
+      "tags": ["win32", "direct2d", "desktop"]
+    },
+    {
+      "name": "needle",
+      "url": "https://github.com/Yisus-4/needle",
+      "description": "Letras sincronizadas de Spotify en pantalla de bloqueo, 100% local.",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "tags": ["macos", "windows", "privacy"]
+    },
+    {
+      "name": "acreditacion",
+      "url": "https://github.com/Yisus-4/acreditacion",
+      "description": "Sistema de gestión para acreditaciones de grado (UNdeC).",
+      "language": "Java",
+      "languageColor": "#B07219",
+      "tags": ["spring-boot", "angular", "docker"]
+    },
+    {
+      "name": "Juez-Tap",
+      "url": "https://github.com/Yisus-4/Juez-Tap",
+      "description": "Juez local offline en red Wi-Fi para el Torneo Argentino de Programación.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "tags": ["offline-first", "tap", "judge"]
+    }
+  ],
+  "links": [
+    {
+      "label": "Instagram",
+      "handle": "@claramontejesus",
+      "url": "https://instagram.com/claramontejesus",
+      "icon": "instagram"
+    },
+    {
+      "label": "GitHub",
+      "handle": "Yisus-4",
+      "url": "https://github.com/Yisus-4",
+      "icon": "github"
+    },
+    {
+      "label": "LinkedIn",
+      "handle": "Jesús Claramonte",
+      "url": "https://www.linkedin.com/in/jesus-claramonte-3a4840262/",
+      "icon": "linkedin"
+    },
+    {
+      "label": "Email",
+      "handle": "claramontejesus@gmail.com",
+      "url": "mailto:claramontejesus@gmail.com",
+      "icon": "mail"
+    }
+  ],
+  "palette": {
+    "light": {
+      "card": "#FAF4F8",
+      "border": "#E6D2DF",
+      "text": "#210C19",
+      "muted": "#76586B",
+      "squares": ["#EFE2EA", "#DEC0D3", "#BD7AA3", "#994277", "#592244"]
+    },
+    "dark": {
+      "card": "#12080E",
+      "border": "#331628",
+      "text": "#FAF2F7",
+      "muted": "#A88B9D",
+      "squares": ["#210F1A", "#4B203A", "#733159", "#994277", "#D86FB0"]
+    }
+  }
+}
